@@ -1,4 +1,4 @@
-## Our Team:
+## Das Team:
 
 * Jennifer Bettendorff
 * Katharina Puchalski
@@ -11,7 +11,7 @@
 
 
 
-### Responsibilities:
+### Verantwortlichkeiten:
 
 * Jennifer Bettendorff:
 * Katharina Puchalski:
