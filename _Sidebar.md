@@ -17,12 +17,17 @@
 * [Personas][personas]
 * [Value Proposition Canvas][valueprop]
 * [Value Driver][valuedriver]
+* [Product Vision Board][prodvision]
+* [Lean Canvas][leancanvas]
+* [Elevator Pitch ][elevatorpitch]
 
 [co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
 [personas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
-
+[prodvision]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
+[leancanvas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
+[elevatorpitch]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
 
 ## Interation 2
 
