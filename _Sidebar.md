@@ -45,7 +45,7 @@
 [architecture]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Architecture
 [commbehav]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior
 [explortest]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up
-[mockups1]:
+[mockups1]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups1
 [mockups2]:
 
 ## Interation 2
