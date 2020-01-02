@@ -21,7 +21,7 @@
 * [Lean Canvas][leancanvas]
 * [Elevator Pitch ][elevatorpitch]
 
-[co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
+[co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/1.-Co-Creation
 [personas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
