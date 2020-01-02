@@ -7,7 +7,7 @@
 * Sarah-Julia Wirth 
 
 
-# Responsibilities:
+## Responsibilities:
 
 * Jennifer Bettendorff:
 * Katharina Puchalski:
