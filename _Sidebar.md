@@ -33,6 +33,19 @@
 
 (1) [Exploration][exploration]
 
+* [User Story Mapping MVP 1][userstorymap]
+* [Architecture][architecture]
+* [Communication Behavior][commbehav]
+* [Exploration Test Set Up][explortest]
+* [Mockups1][mockups1]
+* [Mockups2][mockups2]
+
+[exploration]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration
+[userstorymap]:
+[commbehav]:
+[explortest]: 
+[mockups1]:
+[mockups2]:
 
 ## Interation 2
 
