@@ -5,7 +5,7 @@
 * [Living Lab Prozess][livinglabprozess]
 * [IoT Design Prinzipien][iotprinzipien]
 
-[home]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Einf%C3%BChrung
+[home]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/
 [verantwortlichkeiten]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Verantwortlichkeiten
 [livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
 [iotprinzipien]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
