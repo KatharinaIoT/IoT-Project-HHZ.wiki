@@ -12,7 +12,7 @@
 
 ## Interation 1
 
-1. [Co-Creation][co-creation]
+(1) [Co-Creation][co-creation]
 
 * [Personas][personas]
 * [Value Proposition Canvas][valueprop]
