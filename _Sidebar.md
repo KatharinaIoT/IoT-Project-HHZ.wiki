@@ -1,14 +1,14 @@
 ## Allgemein
 
 * [Einführung][einführung]
-* [Verantwortlichkeiten][responsibilities]
-* [Living Lab Prozess][livinglabprocess]
-* [IoT Design Prinzipien][iotprinciples]
+* [Verantwortlichkeiten][verantwortlichkeiten]
+* [Living Lab Prozess][livinglabprozess]
+* [IoT Design Prinzipien][iotprinzipien]
 
 [einführung]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
-[responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
-[livinglabprocess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Process
-[iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Principles
+[verantwortlichkeiten]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Verantwortlichkeiten
+[livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Process
+[iotprinzipien]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Principles
 
 ## Interation 1
 
