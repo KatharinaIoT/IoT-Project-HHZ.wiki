@@ -2,12 +2,12 @@
 
 * [Home][home]
 * [Responsibilities][responsibilities]
-* [Living Lab Method][livinglabmethod]
+* [Living Lab Process][livinglabprocess]
 * [IoT Principles][iotprinciples]
 
 [home]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
 [responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
-[livinglabmethod]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
+[livinglabprocess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Process
 [iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Principles
 
 ## Interation 1
