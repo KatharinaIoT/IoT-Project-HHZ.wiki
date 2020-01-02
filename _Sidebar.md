@@ -2,10 +2,11 @@ This is a page for my project
 
 [[_TOC_]]
 
-## Credits
+## Home
 
-bla bla
+## Responsibilities
 
-## License
+## Living Lab Process
 
-bla bla
+## IoT Prinicples
+
