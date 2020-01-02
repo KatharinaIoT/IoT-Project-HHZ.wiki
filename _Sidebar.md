@@ -1,6 +1,6 @@
 ## General
 
-1.  [Home][home]
+#   [Home][home]
 * [Responsibilities][responsibilities]
 * [Living Lab Method][livinglabmethod]
 * [IoT Principles][iotprinciples]
