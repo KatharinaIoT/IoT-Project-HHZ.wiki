@@ -21,6 +21,7 @@
 * [Lean Canvas][leancanvas]
 * [Elevator Pitch ][elevatorpitch]
 
+
 [co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/1.-Co-Creation
 [personas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Personas
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Proposition-Canvas
@@ -28,6 +29,10 @@
 [prodvision]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Product-Vision-Board
 [leancanvas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Lean-Canvas
 [elevatorpitch]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Elevator-Pitch
+
+
+(1) [Exploration][exploration]
+
 
 ## Interation 2
 
