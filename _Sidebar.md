@@ -62,5 +62,12 @@
 
 ## Video
 
+[Video][video]
+
+[video]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Video
+
 ## Presentation
 
+[Presentation][presentation]
+
+[presentation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Presentation
