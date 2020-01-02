@@ -26,7 +26,7 @@
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Proposition-Canvas
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Driver
 [prodvision]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Product-Vision-Board
-[leancanvas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
+[leancanvas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Lean-Canvas
 [elevatorpitch]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
 
 ## Interation 2
