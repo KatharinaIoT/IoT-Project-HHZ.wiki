@@ -23,7 +23,7 @@
 
 [co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/1.-Co-Creation
 [personas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Personas
-[valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
+[valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Proposition-Canvas
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
 [prodvision]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
 [leancanvas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
