@@ -19,6 +19,7 @@
 * [Value Driver][valuedriver]
 
 [co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
+[personas]: 
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Method
 
