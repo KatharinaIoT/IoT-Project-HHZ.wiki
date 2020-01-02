@@ -1,9 +1,9 @@
 ## General
 
-[1][Home][home]
-* [Responsibilities][responsibilities]
-* [Living Lab Method][livinglabmethod]
-* [IoT Principles][iotprinciples]
+[Home][home]
+[Responsibilities][responsibilities]
+[Living Lab Method][livinglabmethod]
+[IoT Principles][iotprinciples]
 
 [home]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki
 [responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
