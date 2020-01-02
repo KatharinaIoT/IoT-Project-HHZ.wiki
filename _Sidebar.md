@@ -10,6 +10,16 @@
 [livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
 [iotprinzipien]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
 
+
+## Internet of Things
+
+* [Living Lab Prozess][livinglabprozess]
+* [IoT Design Prinzipien][iotprinzipien]
+
+[livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
+[iotprinzipien]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
+
+
 ## Interation 1
 
 (1) [Co-Creation][co-creation]
