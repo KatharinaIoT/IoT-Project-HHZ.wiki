@@ -41,7 +41,7 @@
 * [Mockups2][mockups2]
 
 [exploration]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration
-[userstorymap]:
+[userstorymap]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-1
 [commbehav]:
 [explortest]: 
 [mockups1]:
