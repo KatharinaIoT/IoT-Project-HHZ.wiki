@@ -11,11 +11,11 @@
 
 * [Living Lab Process][livinglabprocess]
 * [IoT Design Principles][iotprinciples]
-* [Economic Principles][economucpriniples]
+* [Economic Principles][economicpriniples]
 
 [livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
 [iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
-[ökonomprinz]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/%C3%96konomisches-Prinzip
+[economicpriniples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/%C3%96konomisches-Prinzip
 
 
 ## Interation 1
