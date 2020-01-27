@@ -72,6 +72,9 @@
 (2) [Co-Creation][co-creation]
 
 * [Lean Canvas][leancanvas]
+
+(2) [Exploration][exploration]
+
 * [User Story Mapping MVP 1][userstorymap]
 * [Architecture][architecture]
 * [Communication Behavior][commbehav]
