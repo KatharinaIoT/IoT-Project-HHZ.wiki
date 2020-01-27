@@ -13,8 +13,8 @@
 
 ### Responsibilities:
 
-* Jennifer Bettendorff: Video, 
+* Jennifer Bettendorff: Video, Experimentation & Exploration
 * Katharina Puchalski: GitHub, Video, Persona, Value Proproposition Canvas, Value Driver
 * Isabeau Stender: Mockup IoT Platform (App), Lean Canvas, Vision Story Board, Elevator Pitch
-* Tim Reister: Mockup KIM, Video
+* Tim Reister: Mockup KIM, Video, User Story Mapping
 * Sarah-Julia Wirth: Mockup IoT Platform (App), Architecture, Communication Behavior
