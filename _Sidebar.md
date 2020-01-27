@@ -1,6 +1,6 @@
 ## Allgemein
 
-* [Einführung][einführung]
+* [Introduction][einführung]
 * [Verantwortlichkeiten][verantwortlichkeiten]
 
 [einführung]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Einf%C3%BChrung
