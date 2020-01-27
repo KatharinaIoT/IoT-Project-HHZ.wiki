@@ -1,20 +1,20 @@
 ## Allgemein
 
-* [Introduction][einführung]
-* [Verantwortlichkeiten][verantwortlichkeiten]
+* [Introduction][introduction]
+* [Responsibilities][responsibilities]
 
-[einführung]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Einf%C3%BChrung
-[verantwortlichkeiten]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Verantwortlichkeiten
+[introduction]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Einf%C3%BChrung
+[responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Verantwortlichkeiten
 
 
 ## Internet of Things
 
-* [Living Lab Prozess][livinglabprozess]
-* [IoT Design Prinzipien][iotprinzipien]
-* [Ökonomisches Prinzip][ökonomprinz]
+* [Living Lab Process][livinglabprocess]
+* [IoT Design Principles][iotprinciples]
+* [Economic Principles][economucpriniples]
 
 [livinglabprozess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
-[iotprinzipien]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
+[iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
 [ökonomprinz]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/%C3%96konomisches-Prinzip
 
 
