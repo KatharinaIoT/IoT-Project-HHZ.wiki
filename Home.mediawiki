@@ -1,3 +1,3 @@
-Willkommen beim IoT Projekt am HHZ!
+Welcome to the IoT Project @ HHZ
 
-Hier stellen wir unseren Service "xy" vor.
+
