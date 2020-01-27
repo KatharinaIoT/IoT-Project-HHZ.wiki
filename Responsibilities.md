@@ -1,4 +1,4 @@
-## Das Team:
+## The Team:
 
 * Jennifer Bettendorff
 * Katharina Puchalski
