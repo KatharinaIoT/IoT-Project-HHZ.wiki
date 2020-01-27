@@ -1,4 +1,4 @@
-## Allgemein
+## General
 
 * [Introduction][introduction]
 * [Responsibilities][responsibilities]
