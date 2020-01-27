@@ -12,6 +12,7 @@
 * [Living Lab Process][livinglabprocess]
 * [IoT Design Principles][iotprinciples]
 * [Economic Principles][economicpriniples]
+* [IoT Architecture][iotarchitecture]
 
 [livinglabprocess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
 [iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Principles
@@ -69,6 +70,21 @@
 ## Interation 2
 
 (2) [Co-Creation][co-creation]
+
+* [Lean Canvas][leancanvas]
+* [User Story Mapping MVP 1][userstorymap]
+* [Architecture][architecture]
+* [Communication Behavior][commbehav]
+* [Exploration Test Set Up][explortest]
+* [Mockups1][mockups1]
+* [Mockups2][mockups2]
+
+
+(2) [Experimentation][experimentation]
+(2) [Evaluation][evaluation]
+
+
+
 
 ## Video
 
