@@ -3,8 +3,8 @@
 * [Introduction][introduction]
 * [Responsibilities][responsibilities]
 
-[introduction]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Einf%C3%BChrung
-[responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Verantwortlichkeiten
+[introduction]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Introduction
+[responsibilities]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Responsibilities
 
 
 ## Internet of Things
@@ -14,8 +14,8 @@
 * [Economic Principles][economicpriniples]
 
 [livinglabprocess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
-[iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Prinzipien
-[economicpriniples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/%C3%96konomisches-Prinzip
+[iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Principles
+[economicpriniples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Economic-Principles
 
 
 ## Interation 1
