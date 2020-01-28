@@ -94,7 +94,7 @@
 [commbehav2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior-2
 [explortest2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up-2
 [mockups12]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockup-KIM-2
-[mockups22]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-KIM-IoT-Platform
+[mockups22]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockup-KIM-IoT-Platform
 
 (2) [Experimentation][experimentation2]
 
