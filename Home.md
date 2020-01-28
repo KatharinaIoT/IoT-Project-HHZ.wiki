@@ -1,5 +1,5 @@
 Welcome to the IoT Project "KIM".
 
-Navigate through this Wiki by using the sidebar on the left.
+Navigate through this Wiki by using the sidebar on the right.
 
-![Alt Text](https://media.giphy.com/media/U7MUFZS5N3FrwBkaLl/giphy.gif)
+![Alt Text](https://giphy.com/gifs/jULF6f4es5MhJs7Zbi)
