@@ -9,7 +9,7 @@ They also mocked the amount of automation and stated that every family member ne
 
 Some also stated that it would be nice if KIM would be able to serve not only coffee, but also Softdrinks, Tea, Cacao and alcoholic beverages: 
 
-![](https://user-images.githubusercontent.com/60091260/73252446-0b26bf80-41bb-11ea-899a-0656694a7936.png)
+![](https://user-images.githubusercontent.com/60091260/73263342-a5453280-41d0-11ea-87e8-bdc757667b18.png)
 
 Also they demanded a functionality that makes them able to restrict the drinking output to certain users (e.g. children vs. alcohol or "no coffee after 5pm for you": 
 
