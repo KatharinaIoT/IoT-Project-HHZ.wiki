@@ -1,5 +1,5 @@
 **The Product Vision Board captures our idea at a glance**. 
-It describes our product idea, the target group, the needs the product should address, the key product features, and the business goals the product should create for our company. Furthermore, it combines our vision with the before mentioned key elements. 
+<br> It describes our product idea, the target group, the needs the product should address, the key product features, and the business goals the product should create for our company. Furthermore, it combines our vision with the before mentioned key elements. 
 
 For our first idea, the product vision board helped us a lot to overthink our idea. With the board, we could share our thoughts within the team.
 
