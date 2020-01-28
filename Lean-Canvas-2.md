@@ -9,6 +9,4 @@ To proof of our second PoC is understandable we (again) go through each step, t
 
 # 
 
-We will help four and more person household to solve having less stressful mmornings by providing them KIM. They will know about us through Social Media and Smart Home Magazines and they will be convinced to join us because we make their mornings more comfortable and easy and because we already have the knowledge in this particular IoT technology. We will charge them by bought machines and we believe this will cover our development and general business costs. We will measure our performance by tracking how many machines will be sold and how many users acitvely use KIM. 
-
-In the first iteration, it made sense to us so we continued with our further steps.  
+We will help four and more person household to solve stressful situations regarding the preparation of drinks, waste of kitchen space and different habits and moods by providing them KIM - an all-in-one vending machine. They will know about us through Social Media, Smart Home Magazines and due to our cooperation with supermarkets and wholesaler. They will be convinced to join us because we make their whole days more easy and comfortable because we already have the knowledge in this particular IoT technology. We will charge them by bought machines and we believe this will cover our development and general business costs. We will measure our performance by tracking how many machines will be sold and how many users acitvely use KIM. 
