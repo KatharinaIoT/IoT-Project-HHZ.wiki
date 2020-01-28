@@ -9,6 +9,10 @@ Let's have a closer look at Claudia, the Mother of the Family.
 
 ![](https://user-images.githubusercontent.com/59441972/73252963-e54dea80-41bb-11ea-8d35-1de30a79861a.png)
 
+Here is the overview of the drinking habits of the whole family. There are also some limitations for the children.
+
+![](https://user-images.githubusercontent.com/59441972/73253088-1fb78780-41bc-11ea-9ca2-9f12d595ec01.png)
+
 
 
 
