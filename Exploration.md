@@ -4,4 +4,4 @@ Exploration is the second phase of the Living Lab set-up. The goal is to find ou
 
 ### Prototyp
 
-In our project we are developing a first prototype with which you can order a coffee by voice control. For this purpose, a **User Story Mapping of MVP1** was created. Based on this the **Communication Behavior** was described. Now an **Exploration Test Setup** could be built to test the prototype. The procedure was described in a **Mock Up** and still existing media breaks were analyzed.
+In our project we are developing a first prototype with which you can order a coffee by voice control. For this purpose, a **User Story Mapping** of the MVP was created. Based on this the **Communication Behavior** was described. Now an **Exploration Test Setup** could be built to test the prototype. The procedure was described in a **Mock Up** and still existing media breaks were analyzed.
