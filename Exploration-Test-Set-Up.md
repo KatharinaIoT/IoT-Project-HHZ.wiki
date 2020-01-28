@@ -2,9 +2,15 @@ We created a functional and efficient test infrastructure to conduct test cases 
 
 1. Setup Shoebox with cutouts for authentic replicator look
 2. Insert small coffee machine into shoebox (classic product component part)
-![](https://user-images.githubusercontent.com/60091260/73258181-75446200-41c5-11ea-8beb-22fcfd1a3022.png)
+<br>
+
+![image](https://user-images.githubusercontent.com/54065040/73263983-03264a00-41d2-11ea-8861-c1fee4ed8951.png)
+
 3. Plug coffee machine into smart plug
-![](https://user-images.githubusercontent.com/60091260/73258130-5ba31a80-41c5-11ea-9846-7c24d4a24839.png)
+<br>
+
+![image](https://user-images.githubusercontent.com/54065040/73263916-e2f68b00-41d1-11ea-9d53-758090b17e76.png)
+
 4. Connect smart plug with iOS App
 5. Setup Amazon Alexa App 
 6. Enable Smartplug Alexa Skill
