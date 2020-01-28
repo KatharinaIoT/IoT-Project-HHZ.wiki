@@ -1,4 +1,5 @@
-The following figure visualizes the functionality of KIM during the first iteration.
+The following figure visualizes the functionality of KIM during the first iteration. <br>
+
 ![image](https://user-images.githubusercontent.com/60349578/73265274-e93a3680-41d4-11ea-90cb-068ba0bbd5dc.png)
  
 In the initial situation, the machine has to be activated manually in order to produce the drink. 
