@@ -97,7 +97,7 @@ https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 [architecture2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Architecture-2
 [commbehav2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior-2
 [explortest2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up-2
-[mockups12]:
+[mockups12]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-1-(2)
 [mockups22]:
 
 
