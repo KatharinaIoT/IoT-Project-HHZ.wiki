@@ -12,6 +12,6 @@ We created a functional and efficient test infrastructure to conduct test cases 
 ![](https://user-images.githubusercontent.com/60091260/73258241-95742100-41c5-11ea-9b7d-bdf4214ad272.png)
 
 
-[![Alternate Text]({<iframe width="1458" height="519" src="https://www.youtube.com/embed/6gJeGiRqCZE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>} "Link Title")]
+[![Alternate Text]({https://www.youtube.com/embed/6gJeGiRqCZE} "Link Title")]
 
 
