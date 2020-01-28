@@ -2,7 +2,7 @@
 
 The Living Lab is a collaborative research method within an open innovation ecosystem. Unlike a conventional laboratory, the Living Lab works in a real context with a user-centred approach. So it combine research and innovation, which is also called co-creation. The physical and/or organizational boundaries of a Living Lab are defined by purpose, scope and context. The scope, objectives, duration, involvement of stakeholders, level of involvement and limits of the Living Lab are open to participants. A Living Lab could therefore take place on a street, in a house, within an organisation. It could also include a whole city or just an industry. These depend on the project.
 
-An important part of the Living Lab method is the collaboration and cooperation of users and developers, so that all created concepts, scenarios, ideas and related technological artefacts reflect the experiences, needs and desires of the users and are based on real use cases. The users actively contribute to the entire innovation process. The process phases consist of co-creation, exploration, experimentation and evaluation of innovative ideas and concepts.
+An important part of the Living Lab method is the collaboration and cooperation of users and developers, so that all created concepts, scenarios, ideas and related technological artefacts reflect the experiences, needs and desires of the users and are based on real use cases. The users actively contribute to the entire innovation process. The process phases consist of , exploration, experimentation and evaluation of innovative ideas and concepts.
 
 
 ### Why should a Living Lab be organised?
