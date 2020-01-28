@@ -70,9 +70,14 @@
 
 ## Interation 2
 
-(2) [Co-Creation][co-creation]
+(2) [Co-Creation][co-creation2]
 
-* [Lean Canvas][leancanvas]
+[co-creation2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/2.-Co-Creation
+
+* [Lean Canvas][leancanvas2]
+
+
+[leancanvas2]:
 
 (2) [Exploration][exploration]
 
