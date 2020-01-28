@@ -26,3 +26,5 @@ The survey type takes place in a Living Lab set-up. This is a collaboration betw
 2.1 Metric: We ask them about the process: How do you rate the relief in everyday life through a KIM? (Scale from 1-10) <br>
 2.1 The hypothesis is confirmed if the Net Promotor Scores (NPS) is +50 and higher. This assessment is collected by an interview sheet.
 
+![](https://user-images.githubusercontent.com/59471191/73256776-db7bb580-41c2-11ea-9eae-31123d417457.png)
+
