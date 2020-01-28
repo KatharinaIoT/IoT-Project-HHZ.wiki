@@ -19,7 +19,7 @@
 [iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Principles
 [economicpriniples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Economic-Principles
 [iotarchitecture]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Architecture
-[principlesmvp]:
+[principlesmvp]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Principles:-MVP
 
 
 ## Interation 1
