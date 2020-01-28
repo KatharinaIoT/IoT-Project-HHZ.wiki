@@ -9,7 +9,10 @@ We created a functional and efficient test infrastructure to conduct test cases 
 5. Setup Amazon Alexa App 
 6. Enable Smartplug Alexa Skill
 7. Setup routine "Switch on smart plug when saying "Kaffee bitte" 
-![](https://user-images.githubusercontent.com/60091260/73258241-95742100-41c5-11ea-9b7d-bdf4214ad272.png)
+<br>
+
+![image](https://user-images.githubusercontent.com/54065040/73263843-c2c6cc00-41d1-11ea-85aa-26eca1071325.png)
+
 
 
 
