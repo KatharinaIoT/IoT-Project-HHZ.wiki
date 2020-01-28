@@ -3,7 +3,7 @@ In doing so, we want to identify the riskiest assumptions and are able to test t
 
 For our first iteration, we focused on KIM providing coffee for our users by speech recognition.
 
-To proof of our PoC is understandable we go through each step, telling our story ourselves: 
+To proof of our PoC is understandable we go through each step, telling the story to ourselves: 
 # 
 
 ![image](https://user-images.githubusercontent.com/54065040/73249335-fa734b00-41b4-11ea-8f79-73c7de3ca14c.png)
