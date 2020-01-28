@@ -1,10 +1,6 @@
 ## The Team:
 
-* Jennifer Bettendorff
-* Katharina Puchalski
-* Isabeau Stender
-* Tim Reister
-* Sarah-Julia Wirth 
+![image](https://user-images.githubusercontent.com/54065040/73259181-7d050600-41c7-11ea-9380-2fcb4aa0aa3d.png)
 
 
 
