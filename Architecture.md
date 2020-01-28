@@ -28,5 +28,8 @@ Besides **Security functions** are essentials, in order to ensure data privacy a
 
 The following figure visualizes the** IoT platform**, which forms the fundament on which Smart Drinking Service is based.
 
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/60349578/73255337-44156300-41c0-11ea-9604-f0df4b7bdbb2.png">
+
+
 
 
