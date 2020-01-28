@@ -55,7 +55,7 @@
 [userstorymap]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-1
 [commbehav]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior
 [explortest]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up
-[mockups1]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups1
+[mockups1]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockup-KIM
 
 
 (1) [Experimentation][experimentation]
