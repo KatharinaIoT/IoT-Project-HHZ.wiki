@@ -5,6 +5,8 @@ In the case of the KIM the main target group is an extended family. For this rea
 
 Let's have a closer look at Claudia, the Mother of the Family. 
 
+![](https://user-images.githubusercontent.com/59441972/73252963-e54dea80-41bb-11ea-8d35-1de30a79861a.png)
+
 
 
 
