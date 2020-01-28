@@ -1,1 +1,4 @@
 ![](https://user-images.githubusercontent.com/59471191/73264403-f9511680-41d2-11ea-867f-df1ee7f13753.png)
+
+Prototype
+Based on the performed **Experiment** and **Evaluation**, the protype has been refined. The next step was to adapt **User Story Mapping** to MVP2. By implementing face recognition and an IoT platform, the **Communication Behavior** was also extended. The extension of our prototype now includes a camera and an IoT platform.  For this purpose, a **User Story Mapping** was carried out and based on this, the **Communication Behavior** was described. In the **Test Set-Up**, the prototype was tested and the construction was modified. The process has been described in a **Mock-Up** and analyzed regarding media breaks.
