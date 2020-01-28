@@ -5,7 +5,7 @@ Even though the MVP 1 gave a good indication that we hit the right spot, there i
 They also mocked the amount of automation and stated that every family member needs their own profile, so that once the member is somehow identified the machine already knows what they want without even asking: 
 
 
-![](https://user-images.githubusercontent.com/60091260/73251458-4cb66b00-41b9-11ea-8ee8-f62f68777573.png)
+![](https://user-images.githubusercontent.com/60091260/73264024-1a653780-41d2-11ea-80f8-44fa8414fb0d.png)
 
 Some also stated that it would be nice if KIM would be able to serve not only coffee, but also Softdrinks, Tea, Cacao and alcoholic beverages: 
 
