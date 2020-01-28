@@ -1,4 +1,4 @@
-**## KIM - your smart drinking buddy**
+## ** KIM - your smart drinking buddy**
 
 The intelligent fully automated beverage machine serves hot drinks as well as alcoholic and non-alcoholic cold drinks.
 
