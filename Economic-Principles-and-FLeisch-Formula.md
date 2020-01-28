@@ -17,5 +17,7 @@ In order to these knowledge, we created KIM - an all-in-one vending machine. Acc
 ![image](https://user-images.githubusercontent.com/54065040/73255110-e6811680-41bf-11ea-87b7-70c7d67f7089.png)<br>
 _The Internet of Things‐Products‐Services Logic, Page 8_
 
-### **KIM - your smart drinking buddy - Fleisch Formula**<br>
+## KIM - your smart drinking buddy - Fleisch Formula <br>
+
+![image](https://user-images.githubusercontent.com/54065040/73256534-614b3100-41c2-11ea-8306-a43e7d60997a.png)
 
