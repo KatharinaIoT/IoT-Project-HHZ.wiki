@@ -22,7 +22,7 @@
 [principlesmvp]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Principles:-MVP
 
 
-## Interation 1
+## Iteration 1
 
 (1) [Co-Creation][co-creation]
 
@@ -70,7 +70,7 @@
 [evaluation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Evaluation
 
 
-## Interation 2
+## Iteration 2
 
 (2) [Co-Creation][co-creation2]
 
