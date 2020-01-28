@@ -27,3 +27,4 @@ For our first idea, the product vision board helped us a lot to overthink our id
 
 **Our Business Goals**
 <br> explain why it’s beneficial for our company to offer the new product. It states the business benefits we want to achieve with selling it. 
+
