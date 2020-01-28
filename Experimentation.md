@@ -28,3 +28,7 @@ The survey type takes place in a Living Lab set-up. This is a collaboration betw
 
 ![](https://user-images.githubusercontent.com/59471191/73256776-db7bb580-41c2-11ea-9eae-31123d417457.png)
 
+![](https://user-images.githubusercontent.com/59471191/73257126-812f2480-41c3-11ea-866f-a9ed9c49e6a3.png)
+
+**Test phase: **
+The test persons are led individually to the KIM and are given the task of ordering a coffee. The interaction with the KIM is observed and recorded. Additionally, the time until the coffee is ordered is stopped. Finally, the test person is asked about his satisfaction with the process. The results are documented and evaluated.
