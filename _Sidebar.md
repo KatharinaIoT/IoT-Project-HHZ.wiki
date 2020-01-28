@@ -81,15 +81,13 @@
 
 (2) [Exploration][exploration2]
 
-*
-
-https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
+[exploration2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 
 * [User Story Mapping MVP 2][userstorymap2]
 * [Architecture][architecture2]
 * [Communication Behavior][commbehav2]
 * [Exploration Test Set Up][explortest2]
-* [Mockups1][mockups12]
+* [Mockups1][mockups12]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-2-(2)
 * [Mockups2][mockups22]
 
 [exploration2]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
