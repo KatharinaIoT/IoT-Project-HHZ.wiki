@@ -45,5 +45,7 @@ The following figure visualizes the** IoT platform**, which forms the fundament 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/60349578/73255337-44156300-41c0-11ea-9604-f0df4b7bdbb2.png">
 
+The platforms forms the basis of the app "KIM - Your smart drinking buddy!"
+
 
 
