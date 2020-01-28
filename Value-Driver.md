@@ -4,8 +4,8 @@ The intelligent fully automated beverage machine serves hot drinks as well as al
 
 The machine is able to register and identify different persons and to accept personalized beverage requests. The integration of persons into the bevage machine results in the following functions:
 
-Setting of beverage preferences, depending on the daytime (time window)
-Restrictions not to serve certain beverages depending on the person
+* Setting of beverage preferences, depending on the daytime (time window)
+* Restrictions not to serve certain beverages depending on the person or only serve a certain amout of a beverage
 
 An additional platform (app-based) provides users with an interface on which the desired preferences for each individual person can be defined for all daily. The restrictions already mentioned can also be saved here.
 
