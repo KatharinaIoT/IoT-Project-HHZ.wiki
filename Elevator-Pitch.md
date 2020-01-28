@@ -6,4 +6,4 @@ To pitch our idea, we created an elevator pitch for summarizing our idea focusin
 
 #
 
-![image](https://user-images.githubusercontent.com/54065040/73252588-43c69900-41bb-11ea-8dc7-02961b50be43.png)
+![image](https://user-images.githubusercontent.com/54065040/73252693-71134700-41bb-11ea-85bf-ce965b1154b7.png)
