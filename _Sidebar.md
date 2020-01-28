@@ -34,7 +34,7 @@
 * [Elevator Pitch ][elevatorpitch]
 
 
-[co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/1.-Co-Creation
+[co-creation]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Co-Creation
 [personas]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Personas
 [valueprop]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Proposition-Canvas
 [valuedriver]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Value-Driver
@@ -72,7 +72,7 @@
 
 (2) [Co-Creation][co-creation2]
 
-[co-creation2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Co-Creation-2
+[co-creation2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Co-Creation
 
 * [Lean Canvas][leancanvas2]
 
