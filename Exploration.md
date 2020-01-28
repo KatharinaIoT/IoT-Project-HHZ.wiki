@@ -1,0 +1,1 @@
+In this chapter you can read about the exploration phase of the KIM Living Lab process
