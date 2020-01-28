@@ -2,12 +2,12 @@ In the evaluation, possible results from the experimental phase are described an
 
 The following topics can be part of the evaluation:
 
-•	Check results (validation)
-•	Describe and explain the result for each hypothesis (data analysis)
-•	Professional & Expert Evaluation (Experts independently evaluate the usability of an application based on recognized usability principles - the heuristics)
-•	Focus groups (group discussion)
-•	Drawing conclusions (Conclusions)
-•	Describe product adaptations for the next iteration (Conclusions)
+* Check results (validation)
+* Describe and explain the result for each hypothesis (data analysis)
+* Professional & Expert Evaluation (Experts independently evaluate the usability of an application based on recognized usability principles - the heuristics)
+* Focus groups (group discussion)
+* Drawing conclusions (Conclusions)
+* Describe product adaptations for the next iteration (Conclusions)
 
 ### Iteration 1:
 
