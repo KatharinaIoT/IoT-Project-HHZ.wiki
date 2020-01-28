@@ -81,7 +81,7 @@
 
 (2) [Exploration][exploration2]
 
-[exploration2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
+[exploration2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration
 
 * [User Story Mapping MVP 2][userstorymap2]
 * [Communication Behavior][commbehav2]
