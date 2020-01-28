@@ -49,8 +49,8 @@
 * [Architecture][architecture]
 * [Communication Behavior][commbehav]
 * [Exploration Test Set Up][explortest]
-* [Mockups1][mockups1]
-* [Mockups2][mockups2]
+* [Mockup KIM][mockups1]
+* [Mockup IoT Platform KIM][mockups2]
 
 [exploration]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration
 [userstorymap]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-1
@@ -89,8 +89,8 @@
 * [Architecture][architecture2]
 * [Communication Behavior][commbehav2]
 * [Exploration Test Set Up][explortest2]
-* [Mockups1][mockups12]
-* [Mockups2][mockups22]
+* [Mockup KIM 2][mockups12]
+* [Mockup IoT Platform KIM 2][mockups22]
 
 [exploration2]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 [userstorymap2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-2
