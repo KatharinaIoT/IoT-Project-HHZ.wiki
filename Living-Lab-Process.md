@@ -8,7 +8,7 @@ An important part of the Living Lab method is the collaboration and cooperation 
 * **Experimentation**
 * **Evaluation**
 
-More details are available on the respective subpages.
+More details on the individual phases are available on the respective subpages.
 
 
 ### Why should a Living Lab be organised?
