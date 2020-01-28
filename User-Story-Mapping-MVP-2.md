@@ -9,6 +9,6 @@ They also mocked the amount of automation and stated that every family member ne
 
 Some also stated that it would be nice if KIM would be able to serve not only coffee, but also Softdrinks, Tea, Cacao and alcoholic beverages: 
 
-![]((https://user-images.githubusercontent.com/60091260/73252446-0b26bf80-41bb-11ea-899a-0656694a7936.png)
+![](https://user-images.githubusercontent.com/60091260/73252446-0b26bf80-41bb-11ea-899a-0656694a7936.png)
 
 Also they demanded a functionality that makes them able to restrict 
