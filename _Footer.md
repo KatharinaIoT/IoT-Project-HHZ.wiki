@@ -1,1 +1,1 @@
-Jennifer B., Katharina P., Isabeau S., Tim R., Sarah-Julia W.
+Jennifer B., Katharina P., Tim R., Isabeau S., Sarah-Julia W.
