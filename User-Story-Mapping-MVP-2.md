@@ -1,6 +1,6 @@
 Even though the MVP 1 gave a good indication that we hit the right spot, there is still room for improvement. Our users mocked that it feels "unnatural" to speak to their coffee machine. A new user story was derived: 
 
-![](https://user-images.githubusercontent.com/60091260/73250987-4d9acd00-41b8-11ea-8ff8-ae4eabd569d5.png)
+![](https://user-images.githubusercontent.com/60091260/73263914-e1c55e00-41d1-11ea-9047-037f0e4ebaae.png)
 
 They also mocked the amount of automation and stated that every family member needs their own profile, so that once the member is somehow identified the machine already knows what they want without even asking: 
 
