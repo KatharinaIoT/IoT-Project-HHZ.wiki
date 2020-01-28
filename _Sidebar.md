@@ -48,7 +48,7 @@
 * [User Story Mapping MVP 1][userstorymap]
 * [Architecture][architecture]
 * [Communication Behavior][commbehav]
-* [Exploration Test Set Up][explortest]
+* [Exploration Test Setup][explortest]
 * [Mockup KIM][mockups1]
 * [Mockup IoT Platform KIM][mockups2]
 
@@ -87,7 +87,7 @@
 
 * [User Story Mapping MVP 2][userstorymap2]
 * [Communication Behavior][commbehav2]
-* [Exploration Test Set Up][explortest2]
+* [Exploration Test Setup][explortest2]
 * [Mockup KIM 2][mockups12]
 * [Mockup IoT Platform KIM 2][mockups22]
 
