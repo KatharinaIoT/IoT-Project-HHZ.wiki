@@ -13,11 +13,13 @@
 * [IoT Design Principles][iotprinciples]
 * [Economic Principles][economicpriniples]
 * [IoT Architecture][iotarchitecture]
+* [Principles MVP][principlesmvp]
 
 [livinglabprocess]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Living-Lab-Prozess
 [iotprinciples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Design-Principles
 [economicpriniples]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Economic-Principles
 [iotarchitecture]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/IoT-Architecture
+[principlesmvp]:
 
 
 ## Interation 1
