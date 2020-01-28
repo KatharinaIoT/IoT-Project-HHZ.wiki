@@ -77,7 +77,7 @@
 * [Lean Canvas][leancanvas2]
 
 
-[leancanvas2]:
+[leancanvas2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Lean-Canvas-2
 
 (2) [Exploration][exploration]
 
