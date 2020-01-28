@@ -72,7 +72,7 @@
 
 (2) [Co-Creation][co-creation2]
 
-[co-creation2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/2.-Co-Creation
+[co-creation2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Co-Creation-2
 
 * [Lean Canvas][leancanvas2]
 
