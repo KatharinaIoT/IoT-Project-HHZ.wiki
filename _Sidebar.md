@@ -79,19 +79,34 @@
 
 [leancanvas2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Lean-Canvas-2
 
-(2) [Exploration][exploration]
+(2) [Exploration][exploration2]
 
-* [User Story Mapping MVP 1][userstorymap]
-* [Architecture][architecture]
-* [Communication Behavior][commbehav]
-* [Exploration Test Set Up][explortest]
-* [Mockups1][mockups1]
-* [Mockups2][mockups2]
+*
 
+https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 
-(2) [Experimentation][experimentation]
+* [User Story Mapping MVP 1][userstorymap2]
+* [Architecture][architecture2]
+* [Communication Behavior][commbehav2]
+* [Exploration Test Set Up][explortest2]
+* [Mockups1][mockups12]
+* [Mockups2][mockups22]
 
-(2) [Evaluation][evaluation]
+[exploration2]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
+[userstorymap2]:
+[architecture2]:
+[commbehav2]:
+[explortest2]:
+[mockups12]:
+[mockups22]:
+
+(2) [Experimentation]
+
+[experimentation2]:
+
+(2) [Evaluation][evaluation2]
+
+[evaluation2]: 
 
 
 
