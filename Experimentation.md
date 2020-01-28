@@ -20,8 +20,8 @@ The survey type takes place in a Living Lab set-up. This is a collaboration betw
 
 **Hypotheses: ** 
 1.	The test persons know what to do without explanation. 
-a.	Metric: Time until the first order 
-b.	The hypothesis is confirmed if 80% of the test persons order a coffee in less than 1 minute. 
+        1.1 Metric: Time until the first order 
+        1.2 The hypothesis is confirmed if 80% of the test persons order a coffee in less than 1 minute. 
 2.	The test persons are happy about the relief in everyday life. They see the advantage of a KIM and save time. 
 a.	Metric: We ask them about the process: How do you rate the relief in everyday life through a KIM? (Scale from 1-10) 
 b.	The hypothesis is confirmed if the Net Promotor Scores (NPS) is +50 and higher. This assessment is collected by an interview sheet.
