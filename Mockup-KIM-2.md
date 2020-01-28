@@ -1,6 +1,9 @@
-
+The following figure visualizes the functionality of KIM during the first iteration. 
 
 ![image](https://user-images.githubusercontent.com/60349578/73258524-2814c000-41c6-11ea-8676-9cb4bda6a3cd.png)
+
+In the initial situation, the machine has to be activated manually in order to produce the drink. 
+Now the beverage request is simply addressed by voice, recognized by Amazon Echo, transferred to the coffee machine where the beverage is generated.  
 
 **Media break** 
 
