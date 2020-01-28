@@ -46,7 +46,6 @@
 (1) [Exploration][exploration]
 
 * [User Story Mapping MVP 1][userstorymap]
-* [Architecture][architecture]
 * [Communication Behavior][commbehav]
 * [Exploration Test Setup][explortest]
 * [Mockup KIM][mockups1]
