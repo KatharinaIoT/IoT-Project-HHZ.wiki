@@ -16,4 +16,4 @@ Also they demanded a functionality that makes them able to restrict the drinking
 ![](https://user-images.githubusercontent.com/60091260/73263228-631bf100-41d0-11ea-9ecb-f26daa26d7f1.png)
 
 All these user stories can be summarized into the following MVP 2: 
-![](https://user-images.githubusercontent.com/60091260/73253315-92c0fe00-41bc-11ea-8d58-a3fdf6ad8b83.png)
+![](https://user-images.githubusercontent.com/60091260/73263496-f5bc9000-41d0-11ea-954e-d0c0b20bd491.png)
