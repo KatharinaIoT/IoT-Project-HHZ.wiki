@@ -1,1 +1,1 @@
-lalala
+The second test setup is mocking the implementation of the facial recognition including the user management and the addition of more beverages. This 
