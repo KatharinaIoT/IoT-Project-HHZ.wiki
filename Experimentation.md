@@ -18,7 +18,7 @@ The MVP consists of the first prototype, the KIM 1.0. KIM includes a box, in whi
 **Survey type:** 
 The survey type takes place in a Living Lab set-up. This is a collaboration between our development and the users.  The prototype is shown to selected test persons without further explanation. They are asked to order a coffee. We are interested in how easy it is to use the KIM, how comfortable the test persons feel with this type of beverage selection and whether it makes everyday life easier.
 
-**Hypotheses: ** 
+**Hypotheses:**
 1.	The test persons know what to do without explanation. <br>
 1.1 Metric: Time until the first order <br>
 1.2 The hypothesis is confirmed if 80% of the test persons order a coffee in less than 1 minute. 
