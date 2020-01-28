@@ -25,3 +25,8 @@ Furthermore, there are **additional functions** such as **analytics or Big Data 
 Besides **Security functions** are essentials, in order to ensure data privacy and unauthorized access. 
 
 
+
+The following figure visualizes the** IoT platform**, which forms the fundament on which Smart Drinking Service is based.
+
+
+
