@@ -7,6 +7,7 @@ An important part of the Living Lab method is the collaboration and cooperation 
 * **Exploration** 
 * **Experimentation**
 * **Evaluation**
+
 More details are available on the respective subpages.
 
 
