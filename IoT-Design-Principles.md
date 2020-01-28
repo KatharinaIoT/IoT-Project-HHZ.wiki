@@ -10,7 +10,7 @@
 * Invisibility should not go so far that system states are no longer traceable
 * Invisible technology vs. traceability of behavior
 
-# **Our implementation of the design principles:**
+### # **Our implementation of the design principles:**
 
 **Invisibility:**
 
