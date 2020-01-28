@@ -8,7 +8,8 @@ A media disruption occurs when data is entered manually during information proce
 
 
 ![image](https://user-images.githubusercontent.com/54065040/73254502-d3217b80-41be-11ea-97bf-ebea2ce96281.png)
-____Fleisch/Weinberger/Wortmann 2014, Page 7___
+<br>_Fleisch/Weinberger/Wortmann 2014, Page 7_
 
 The use of digital business models is becoming more and more relevant for traditional physical industries. In the Internet of Things, these two characteristics combined create a hybrid construct. In the value creation levels shown above, it can be seen that a large number of IoT applications can be involved in such a hybrid product.
 
+### **KIM - your smart drinking buddy**<br>
