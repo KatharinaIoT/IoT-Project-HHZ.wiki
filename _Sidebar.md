@@ -53,7 +53,6 @@
 
 [exploration]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration
 [userstorymap]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-1
-[architecture]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Architecture
 [commbehav]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior
 [explortest]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up
 [mockups1]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups1
@@ -92,7 +91,6 @@
 
 [exploration2]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 [userstorymap2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-2
-[architecture2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Architecture-2
 [commbehav2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior-2
 [explortest2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up-2
 [mockups12]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-1-(2)
