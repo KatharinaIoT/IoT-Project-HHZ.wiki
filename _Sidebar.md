@@ -87,15 +87,14 @@
 * [Communication Behavior][commbehav2]
 * [Exploration Test Setup][explortest2]
 * [Mockup KIM 2][mockups12]
-* [Mockup IoT Platform KIM 2][mockups22]
+* [Mockup KIM IoT Platform][mockups22]
 
 [exploration2]:https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-2
 [userstorymap2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/User-Story-Mapping-MVP-2
 [commbehav2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Communication-Behavior-2
 [explortest2]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Exploration-Test-Set-Up-2
 [mockups12]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockup-KIM-2
-[mockups22]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-2-(2)
-
+[mockups22]: https://github.com/KatharinaIoT/IoT-Project-HHZ/wiki/Mockups-KIM-IoT-Platform
 
 (2) [Experimentation][experimentation2]
 
