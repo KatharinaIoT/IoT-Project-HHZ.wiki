@@ -21,3 +21,5 @@ _The Internet of Things‐Products‐Services Logic, Page 8_
 
 ![image](https://user-images.githubusercontent.com/54065040/73256534-614b3100-41c2-11ea-8306-a43e7d60997a.png)
 
+Source:
+https://www.iot-lab.ch/wp-content/uploads/2014/11/EN_Bosch-Lab-White-Paper-GM-im-IOT-1_3.pdf
