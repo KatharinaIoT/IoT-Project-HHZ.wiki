@@ -4,12 +4,6 @@ The Living Lab is a collaborative research method within an open innovation ecos
 
 An important part of the Living Lab method is the collaboration and cooperation of users and developers, so that all created concepts, scenarios, ideas and related technological artefacts reflect the experiences, needs and desires of the users and are based on real use cases. The users actively contribute to the entire innovation process. The process phases consist of co-creation, exploration, experimentation and evaluation of innovative ideas and concepts.
 
-## Co-Creation
-
-
-
-
-
 
 ### Why should a Living Lab be organised?
 
