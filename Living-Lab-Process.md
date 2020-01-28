@@ -4,6 +4,7 @@ The Living Lab is a collaborative research method within an open innovation ecos
 
 An important part of the Living Lab method is the collaboration and cooperation of users and developers, so that all created concepts, scenarios, ideas and related technological artefacts reflect the experiences, needs and desires of the users and are based on real use cases. The users actively contribute to the entire innovation process. The process phases consist of co-creation, exploration, experimentation and evaluation of innovative ideas and concepts.
 
+## Co-Creation
 
 
 
@@ -12,4 +13,4 @@ An important part of the Living Lab method is the collaboration and cooperation 
 
 ### Why should a Living Lab be organised?
 
-When complex challenges are addressed in an evolving and changing real context, it becomes very difficult for a single actor to find the right solution. Through the cooperation of different users and actors, and by jointly developing approaches to solutions, complexity and uncertainty are reduced and the chance for a sustainable solution is increased. Research shows that Living Labs with network structures based on comprehensive knowledge and information exchange and cooperation between several actors are more likely to lead to radical innovations than centralized network structures that are more likely to lead to incremental changes and innovations
+When complex challenges are addressed in an evolving and changing real context, it becomes very difficult for a single actor to find the right solution. Through the cooperation of different users and actors, and by jointly developing approaches to solutions, complexity and uncertainty are reduced and the chance for a sustainable solution is increased. Research shows that Living Labs with network structures based on comprehensive knowledge and information exchange and cooperation between several actors are more likely to lead to radical innovations than centralized network structures that are more likely to lead to incremental changes and innovations.
