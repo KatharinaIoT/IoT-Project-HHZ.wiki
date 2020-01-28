@@ -6,24 +6,24 @@ For our first idea, the product vision board helped us a lot to overthink our id
 # 
 
 **Our Vision**
-describes the overarching goal that we want to achieve.
+<br> describes the overarching goal that we want to achieve.
 
 <br>
 
 **The Target Group** 
-describes the main target segment we want to address. Moreover, the users (our personas) who most likely benefit from our product are menntioned as well. We chose to focus on one clear-cut target group to match the needs ideally to pur product features. 
+<br> describes the main target segment we want to address. Moreover, the users (our personas) who most likely benefit from our product are menntioned as well. We chose to focus on one clear-cut target group to match the needs ideally to pur product features. 
 
 <br>
 
 **The Needs**
-describes our product’s primary benefits it offers. We identified three key benefits which we prioritized in the below seen board.
+<br> describes our product’s primary benefits it offers. We identified three key benefits which we prioritized in the below seen board.
 
 <br>
 
 **The Product**
-summarises the three features of our product that make it stand out and are our unique selling proposition. 
+<br> summarises the three features of our product that make it stand out and are our unique selling proposition. 
 
 <br>
 
 **Our Business Goals**
-explain why it’s beneficial for our company to offer the new product. It states the business benefits we want to achieve with selling it. 
+<br> explain why it’s beneficial for our company to offer the new product. It states the business benefits we want to achieve with selling it. 
