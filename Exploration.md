@@ -1,1 +1,1 @@
-In this chapter you can read about the exploration phase of the KIM Living Lab process
+Exploration is the second phase of the Living Lab set-up. The goal is to find out possible errors or discrepancies in the product or service. Mainly the prototyping method is used here. This method simulates products or services. These can then be presented to the research team and other stakeholders in a visual way. Rapid prototyping or fake mock-ups are often used for this purpose.
