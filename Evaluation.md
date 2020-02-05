@@ -20,7 +20,7 @@ Hypothesis 1: Not confirmed, because the time until the test person ordered the 
 Hypothesis 2: Not confirmed, because NPS was too low. In the end, the test persons were not satisfied with the time spent and did not see any advantage. Starting the coffee machine manually is easier.
 
 **Identified issues:**
-KIM does not simplify the morning routine and saves time. Even though you can now place orders just like in a normal café automation for all family members is not given yet.
+KIM does not simplify the morning routine and saves time. Even though you can now place orders just like in normal café automation for all family members is not given yet.
 
 **Conclusion:**
 Increase usability and extend benefits so that the advantages of KIM are obvious to the user.
