@@ -1,5 +1,5 @@
 **Invisibility**
-* Technology works in the background, i.e. user does not use technology separately / not in addition to the object
+* Technology works in the background, i.e. the user does not use technology separately / not in addition to the object
 * No separate GUI
 
 **Manual override**
@@ -18,8 +18,8 @@ Machines like a coffee machine or bottles disappear and the preparation of the d
 
 **Manual override:**
 
-The beverage preparation can be interrupted by voice control. For example, if you normally drink a coffee in the morning, this is prepared as soon as the face is recognised, if you only want water on a certain morning you can give this to KIM by voice command and KIM will fulfil the drink desire.
+The beverage preparation can be interrupted by voice control. For example, if you normally drink a coffee in the morning, this is prepared as soon as the face is recognized, if you only want water on a certain morning you can give this to KIM by voice command and KIM will fulfill the drink desire.
 
 **Feedback:**
 
-Feedback takes place in two forms. Firstly, the colour of the KIM changes. Red means "Drink request cannot be fulfilled" and green means "Drink is being prepared". The user receives the second feedback in by a voice output. In case of a non-fulfilment it is explained why the drink is not prepared.
+Feedback takes place in two forms. Firstly, the color of the KIM changes. Red means "Drink request cannot be fulfilled" and green means "Drink is being prepared". The user receives the second feedback by voice output. In case of a non-fulfillment, it is explained why the drink is not prepared.
