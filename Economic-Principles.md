@@ -1,6 +1,6 @@
 According to Elgar Fleisch, the logic of IoT business models can be described as hybrid solutions of physical products and digital services. In the following, we call it "The Fleisch Formula".
 
-Because of the increasing amount of physical products which aer based on digital business models, our company decided to also offer an IoT based product. 
+Because of the increasing amount of physical products that are based on digital business models, our company decided to also offer an IoT based product. 
 
 
 **Media Disruptions** <br>
@@ -10,9 +10,9 @@ A media disruption occurs when data is entered manually during information proce
 ![image](https://user-images.githubusercontent.com/54065040/73254502-d3217b80-41be-11ea-97bf-ebea2ce96281.png)
 <br>_Fleisch/Weinberger/Wortmann 2014, Page 7_
 
-The use of digital business models is becoming more and more relevant for traditional physical industries. In the Internet of Things, these two characteristics combined create a hybrid construct. In the value creation levels shown above, it can be seen that a large number of IoT elements can be involved in such a hybrid product.
+The use of digital business models is becoming more and more relevant for traditional physical industries. In the Internet of Things, these two characteristics combined to create a hybrid construct. In the value creation levels shown above, it can be seen that a large number of IoT elements can be involved in such a hybrid product.
 
-In order to these knowledge, we created KIM - an all-in-one vending machine. According to the Fleisch Formula, we created a product-service-logic for our IoT product - **KIM**.
+In order to this knowledge, we created KIM - an all-in-one vending machine. According to the Fleisch Formula, we created a product-service-logic for our IoT product - **KIM**.
 <br>
 ![image](https://user-images.githubusercontent.com/54065040/73255110-e6811680-41bf-11ea-87b7-70c7d67f7089.png)<br>
 _The Internet of Things‐Products‐Services Logic, Page 8_
