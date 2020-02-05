@@ -1,8 +1,8 @@
-For our desired product "KIM" (Kitchen Identification Machine) we started of with the following basic user story
+For our desired product "KIM" (Kitchen Identification Machine) we started off with the following basic user story
 
 ![](https://user-images.githubusercontent.com/60091260/73263787-a6c32a80-41d1-11ea-9528-abe9299c12b2.png)
 
-The general idea is that in order to be able to sell a product that prepares a hot drink for you. Essentially the MVP could be a normal coffee machine, however this does not reflect our vision of an facilitated user interaction. Therefore the "core functionality" of preparing coffee is extended with speech input. In order for the product to work there is the need to have an interface between the speech input and the coffee machine. 
+The general idea is that in order to be able to sell a product that prepares a hot drink for you. Essentially the MVP could be a normal coffee machine, however, this does not reflect our vision of facilitated user interaction. Therefore the "core functionality" of preparing coffee is extended with speech input. In order for the product to work there is the need to have an interface between the speech input and the coffee machine. 
 With this MVP you are able to easily order a coffee at your own kitchen: 
 
 ![](https://user-images.githubusercontent.com/60091260/73263533-0ec54100-41d1-11ea-8094-399b1f3b163e.png)
