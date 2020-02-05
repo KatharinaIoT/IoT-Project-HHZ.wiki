@@ -9,14 +9,14 @@
 **Direct Connection**
 
 * Device is internet-caple and using the IP protocol.
-* Direct communication of platform-services with device. 
+* Direct communication of platform-services with the device. 
 
 **Messaging**
 
 * The exchange of messages is based on the push principle.
 * The message exchange is triggered by the sender.
 * Amazon Echo receives voice input.
-* Amazon Echo is IP-based connected to the IoT platform and delivers input to Process Engine, which transmits request to the beverage machine.
+* Amazon Echo is IP-based connected to the IoT platform and delivers input to Process Engine, which transmits the request to the beverage machine.
 
 **Data transport** 
 
