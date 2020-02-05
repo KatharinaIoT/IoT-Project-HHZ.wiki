@@ -5,7 +5,7 @@
 **Direct Connection**
 
 * Device is internet-caple and using the IP protocol.
-* Direct communication of platform-services with device. 
+* Direct communication of platform-services with the device. 
 
 
 **Messaging** 
@@ -18,7 +18,7 @@
 
 * The data transport is sporadic.
 * Data is delivered according to consumers' consumption.
-* Few data is exchanged triggered by voice recognition due to Amazon Echo. 
+* Few data is exchanged triggered by face recognition. 
 
 
 
