@@ -35,7 +35,7 @@ For instance, there are different users whose different preferences must be take
 
 Furthermore, there are **additional functions** such as **analytics or Big Data Processing**, to offer drinks to consumers according to their preferences.
 
-**Big Data Processing / Analytics** is required to identify consumer preferences based on their voice.
+**Big Data Processing / Analytics** is required to implement behavior analysis based on user profile and drinking preferences. However it is not needed in the first iteration.
 
 Besides **Security functions** are essentials, in order to ensure data privacy and unauthorized access. 
 
@@ -45,6 +45,7 @@ The following figure visualizes the **IoT platform**, which forms the fundament 
 
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/60349578/73255337-44156300-41c0-11ea-9604-f0df4b7bdbb2.png">
 
+The Identity Management includes facial recognition. 
 The platform forms the basis of the app "KIM - Your smart drinking buddy!"
 
 
