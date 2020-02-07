@@ -33,7 +33,7 @@ For instance, there are different users whose different preferences must be take
 • **Device Management** links IoT devices with IoT applications. 
 
 
-Furthermore, there are **additional functions** such as **analytics or Big Data Processing**, to offer drinks to consumers according to their preferences.
+Furthermore, there are **additional functions**. 
 
 **Big Data Processing / Analytics** is required to implement behavior analysis based on user profile and drinking preferences. However it is not needed in the first iteration.
 
